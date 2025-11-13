@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [API Test Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utils.ExtentReporter"/>
+  </listeners>
+  <test thread-count="2" parallel="tests" name="Login Tests(failed)">
+    <classes>
+      <class name="testcases.LoginTests">
+        <methods>
+          <include name="setup"/>
+          <include name="testValidUserLogin"/>
+          <include name="testInvalidUserLogin"/>
+        </methods>
+      </class> <!-- testcases.LoginTests -->
+    </classes>
+  </test> <!-- Login Tests(failed) -->
+  <test thread-count="2" parallel="tests" name="Schema Tests(failed)">
+    <classes>
+      <class name="testcases.SchemaTests">
+        <methods>
+          <include name="setup"/>
+          <include name="testUserSchema"/>
+          <include name="testProductSchema"/>
+          <include name="testCartSchema"/>
+        </methods>
+      </class> <!-- testcases.SchemaTests -->
+    </classes>
+  </test> <!-- Schema Tests(failed) -->
+  <test thread-count="2" parallel="tests" name="Cart Tests(failed)">
+    <classes>
+      <class name="testcases.CartTests">
+        <methods>
+          <include name="setup"/>
+          <include name="testGetCartsWithLimit"/>
+          <include name="testUpdateCart"/>
+          <include name="testGetAllCarts"/>
+          <include name="testGetCartById"/>
+          <include name="testGetCartsSortedAsc"/>
+          <include name="testGetCartsByDateRange"/>
+          <include name="testGetUserCart"/>
+          <include name="testDeleteCart"/>
+          <include name="testGetCartsSorted"/>
+          <include name="testCreateCart"/>
+        </methods>
+      </class> <!-- testcases.CartTests -->
+    </classes>
+  </test> <!-- Cart Tests(failed) -->
+</suite> <!-- Failed suite [API Test Suite] -->

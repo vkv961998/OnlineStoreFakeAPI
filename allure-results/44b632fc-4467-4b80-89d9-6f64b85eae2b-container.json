@@ -1,0 +1,1 @@
+{"uuid":"44b632fc-4467-4b80-89d9-6f64b85eae2b","name":"testcases.CartTests","children":["3dd07c0b-3df3-4af5-8d67-bcbab84476ba"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1762935259653,"stop":1762935260747}],"afters":[],"start":1762935259571,"stop":1762935264330}
